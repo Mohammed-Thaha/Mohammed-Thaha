@@ -81,8 +81,3 @@ I’m a Computer Science Engineering student passionate about building innovativ
 </details>
 
 
----
-[![](https://visitcount.itsvg.in/api?id=mohammed-thaha&icon=3&color=0)](https://visitcount.itsvg.in)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Mohammed-Thaha&color=blue&style=for-the-badge)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
